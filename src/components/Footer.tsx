@@ -5,7 +5,7 @@ export default function Footer() {
     <footer className="bg-[#205D38] text-white py-12 text-center mt-auto">
       <div className="max-w-6xl mx-auto px-4">
         <div className="mb-8">
-          <a href="https://anhaus360.managebuilding.com/Resident/portal/login" target="_blank" rel="noopener noreferrer" className="inline-block transition-transform hover:scale-105">
+          <a href="https://propra.io/login" target="_blank" rel="noopener noreferrer" className="inline-block transition-transform hover:scale-105">
             <Image src="/529.png" alt="Resident Login" width={321} height={59} />
           </a>
         </div>

@@ -42,7 +42,7 @@ export default function TenantsPage() {
               <h3 className="text-xl font-bold text-[#205D38] mb-2">Resident Portal</h3>
               <p className="text-sm text-gray-600 mb-4">Pay rent, submit maintenance requests, and view your lease documents all in one place.</p>
               <a 
-                href="https://anhaus360.managebuilding.com/Resident/portal/login" 
+                href="https://propra.io/login" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="inline-block bg-[#205D38] text-white font-bold py-3 px-8 rounded-full hover:bg-[#154226] transition-colors"
