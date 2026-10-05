@@ -55,34 +55,14 @@ export default function PropertyOwnerPage() {
       <section className="py-20 bg-gray-50">
         <div className="max-w-6xl mx-auto px-4">
           <h2 className="text-4xl font-bold text-center text-[#205D38] mb-16">The Team Behind Anhaus360</h2>
-          <div className="grid md:grid-cols-2 gap-16 relative">
-            {/* Carlos */}
-            <div className="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 flex flex-col items-center">
-              <div className="w-48 h-48 relative mb-8 rounded-full overflow-hidden border-4 border-[#205D38]/10">
-                <Image src="/437.png" alt="Carlos A. Barreto" fill className="object-cover" />
-              </div>
-              <h3 className="text-3xl font-bold text-[#544E41] mb-2">Carlos A. Barreto</h3>
-              <p className="text-sm font-bold text-[#71D34B] uppercase tracking-wider mb-6">Co-Founder</p>
-              <p className="text-gray-600 leading-relaxed text-center mb-8">
-                I have dedicated over 20 years of my life to enrich the customer service experience in the luxury management world, working across many different demographics to drive passionate teams that thrived on what they love to do. My passion for design and real-estate brought me to this dream opportunity where we connect with the community by taking care of one of their most important assets.
-              </p>
-              <div className="mt-auto flex flex-col items-center gap-3 w-full">
-                <a href="mailto:carlos@anhaus360.ca" className="w-full text-center py-3 border border-[#205D38] text-[#205D38] rounded-full hover:bg-[#205D38] hover:text-white transition-colors font-semibold">
-                  carlos@anhaus360.ca
-                </a>
-                <a href="tel:+16472095984" className="w-full text-center py-3 bg-[#205D38] text-white rounded-full hover:bg-[#154226] transition-colors font-semibold">
-                  (647) 209-5984
-                </a>
-              </div>
-            </div>
-
+          <div className="max-w-xl mx-auto">
             {/* Hernando */}
             <div className="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 flex flex-col items-center">
               <div className="w-48 h-48 relative mb-8 rounded-full overflow-hidden border-4 border-[#205D38]/10">
                 <Image src="/438.png" alt="Hernando Trujillo" fill className="object-cover" />
               </div>
               <h3 className="text-3xl font-bold text-[#544E41] mb-2">Hernando Trujillo</h3>
-              <p className="text-sm font-bold text-[#71D34B] uppercase tracking-wider mb-6">Co-Founder</p>
+              <p className="text-sm font-bold text-[#71D34B] uppercase tracking-wider mb-6">Founder</p>
               <p className="text-gray-600 leading-relaxed text-center mb-8">
                 Real Estate has been my passion for the last five years of my life, along the way I’ve been fortunate to meet people and connect with families of different backgrounds at different stages of their homeownership journey. Coming from contribution has been the driving force of my career and encompasses my day to day approach towards my clients and business.
               </p>
